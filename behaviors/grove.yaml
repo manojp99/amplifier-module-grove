@@ -1,0 +1,18 @@
+bundle:
+  name: grove-behavior
+  version: 1.0.0
+  description: "Grove host relay — register with --app to compose into every session"
+
+hooks:
+  - module: hooks-host-relay
+    source: git+https://github.com/manojp99/amplifier-module-grove@main#subdirectory=modules/hooks-host-relay
+    config:
+      relay_events:
+        - "tool:post"
+        - "execution:end"
+        - "execution:start"
+        - "provider:response"
+
+tools:
+  - module: tool-grove-actions
+    source: git+https://github.com/manojp99/amplifier-module-grove@main#subdirectory=modules/tool-grove-actions

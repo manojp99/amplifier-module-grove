@@ -1,0 +1,23 @@
+[project]
+name = "amplifier-module-tool-grove-actions"
+version = "0.1.0"
+description = "Grove-specific tool — triggers Grove UI actions from the Amplifier agent"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["httpx>=0.27.0"]
+
+[project.entry-points."amplifier.modules"]
+tool-grove-actions = "amplifier_module_tool_grove_actions:mount"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["amplifier_module_tool_grove_actions"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-p no:amplifier_module"
