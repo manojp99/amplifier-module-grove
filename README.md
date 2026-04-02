@@ -8,7 +8,7 @@ Register as an Amplifier app bundle (automatically composes with every session):
 
 ```bash
 amplifier bundle add \
-  git+https://github.com/manojp99/amplifier-module-grove@main#subdirectory=behaviors/grove.yaml \
+  git+https://github.com/manojp99/amplifier-module-grove@main \
   --app
 ```
 
